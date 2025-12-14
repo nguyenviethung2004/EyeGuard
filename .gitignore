@@ -1,0 +1,10 @@
+__pycache__/
+.env
+venv/
+.env/
+*.pt
+*.pth
+Data/
+Demo-EyeGuard/
+EyeGuard/
+Models/
